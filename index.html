@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diego Ray, full-stack developer di Bali</title>
+  <meta name="description" content="Portofolio Diego Ray, full-stack developer di Bali. Laravel sehari-hari, Next.js dan Swift untuk project sendiri.">
+  <meta name="theme-color" content="#fbe9db">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236a1f3a'/%3E%3Crect x='8.5' y='8.5' width='15' height='15' rx='3.5' transform='rotate(45 16 16)' fill='%23f4b95d'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/vendor/aos.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <noscript><style>[data-aos]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#proyek" data-en="Skip to projects">Langsung ke project</a>
+
+  <!--
+    Teks Indonesia ada di dalam elemen, terjemahannya di atribut data-en.
+    Ubah keduanya kalau mengganti isi.
+  -->
+
+  <header class="topbar">
+    <nav class="navbar navbar-expand-md p-0" aria-label="Utama">
+      <a class="wordmark" href="#top">diegoray</a>
+      <button class="menu-btn d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span class="bars" aria-hidden="true"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li><a href="#proyek" data-en="Projects">Project</a></li>
+          <li><a href="#keahlian" data-en="Skills">Keahlian</a></li>
+          <li><a href="#pengalaman" data-en="Experience">Pengalaman</a></li>
+          <li><a href="#kontak" data-en="Contact">Kontak</a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-art">
+        <!-- Berlian membulat; foto dipotong oleh bentuk yang sama supaya tepi bawahnya rapi -->
+        <svg viewBox="0 0 1000 1000" role="img" aria-label="Diego Ray" data-en-label="Diego Ray">
+          <defs><clipPath id="diamond"><rect x="150" y="-30" width="900" height="900" rx="190" transform="rotate(45 600 420)"/></clipPath></defs>
+          <g clip-path="url(#diamond)">
+            <rect x="-100" y="-300" width="1400" height="1400" fill="var(--orange)"/>
+            <text class="signature" x="575" y="610" text-anchor="middle" aria-hidden="true">Diego Ray</text>
+            <image class="person" href="assets/img/diego-cutout.webp" x="100" y="45" width="970" height="970"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-text">
+        <p class="hello" data-en="Hi, I’m">Halo, saya</p>
+        <h1>Diego<br>Ray</h1>
+        <p class="role" data-en="Full-stack developer in Bali. Laravel by day, Next.js and Swift for projects of my own.">Full-stack developer di Bali. Laravel setiap hari, Next.js dan Swift untuk project sendiri.</p>
+        <div class="cta">
+          <a class="btn-solid" href="#proyek" data-en="See projects">Lihat project</a>
+          <a class="btn-line" href="#kontak" data-en="Contact me">Hubungi saya</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="proyek">
+      <h2 data-en="Projects">Project</h2>
+
+      <article class="clip" data-aos="fade-up">
+        <div class="clip-copy">
+          <h3>ClipHistory</h3>
+          <p class="lede" data-en="Clipboard history for macOS, in the spirit of Windows + V.">Riwayat clipboard untuk macOS, tampilannya ala Windows + V.</p>
+          <p data-en="Press the shortcut in any app, pick an item, and it’s pasted right away. Text, links, images and files are all kept on your own Mac. Nothing marked secret by a password manager is recorded.">Tekan shortcut di app mana pun, pilih item, dan isinya langsung ditempel. Teks, link, gambar, dan file semuanya disimpan di Mac sendiri. Isi yang ditandai rahasia oleh password manager tidak direkam.</p>
+          <p class="keys" aria-label="Shift Command V"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>V</kbd></p>
+          <p class="stack">Swift, SwiftUI, macOS 14+</p>
+          <div class="links">
+            <a href="https://github.com/diegoray/ClipHistory/releases/latest" data-en="Download the DMG">Unduh DMG</a>
+            <a href="https://github.com/diegoray/ClipHistory" data-en="Source code">Kode sumber</a>
+          </div>
+        </div>
+        <div class="clip-shots">
+          <img class="shot-settings" src="assets/img/cliphistory-settings.webp" data-en-src="assets/img/cliphistory-settings-en.webp" width="720" height="850" loading="lazy" alt="Jendela pengaturan ClipHistory" data-en-alt="ClipHistory settings window">
+          <img class="shot-panel" src="assets/img/cliphistory-panel.webp" data-en-src="assets/img/cliphistory-panel-en.webp" width="720" height="920" loading="lazy" alt="Panel riwayat ClipHistory berisi teks, link, dan gambar" data-en-alt="ClipHistory panel holding text, a link and an image">
+        </div>
+      </article>
+
+      <article class="lapangin" data-aos="fade-up">
+        <div class="swiper" aria-label="Screenshot Lapangin">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="assets/img/lapangin-book.webp" width="1440" height="900" loading="lazy" alt="Alur booking empat langkah di Lapangin" data-en-alt="Lapangin’s four-step booking flow"></div>
+            <div class="swiper-slide"><img src="assets/img/lapangin-list.webp" width="1440" height="900" loading="lazy" alt="Daftar lapangan padel dengan filter indoor dan outdoor" data-en-alt="Padel court list with indoor and outdoor filters"></div>
+            <div class="swiper-slide"><img src="assets/img/lapangin-home.webp" width="1440" height="900" loading="lazy" alt="Beranda Lapangin" data-en-alt="Lapangin home page"></div>
+          </div>
+        </div>
+        <div class="lapangin-copy">
+          <h3>Lapangin</h3>
+          <p class="lede" data-en="A prototype for booking padel courts.">Prototipe sewa lapangan padel.</p>
+          <p data-en="Filter indoor or outdoor courts, then book in four steps: court, schedule, payment, confirmation.">Saring lapangan indoor atau outdoor, lalu pesan dalam empat langkah: lapangan, jadwal, pembayaran, konfirmasi.</p>
+          <p class="stack">Next.js, TypeScript, Drizzle, PostgreSQL, Docker</p>
+          <div class="links">
+            <a href="https://github.com/diegoray/lapangin" data-en="Source code">Kode sumber</a>
+            <span class="slide-nav">
+              <button type="button" class="prev" aria-label="Screenshot sebelumnya" data-en-label="Previous screenshot">←</button>
+              <button type="button" class="next" aria-label="Screenshot berikutnya" data-en-label="Next screenshot">→</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="more-title" data-en="Earlier work">Yang lebih lama</h3>
+      <ul class="more">
+        <li><a href="https://github.com/diegoray/next-restaurant">
+          <span class="yr">2024</span>
+          <strong data-en="Restaurant storefront">Toko restoran</strong>
+          <span data-en="Practice project for the Next.js App Router.">Project latihan App Router di Next.js.</span>
+          <em>Next.js, Tailwind</em></a></li>
+        <li><a href="https://github.com/diegoray/sales-forecasting-gru-deploy">
+          <span class="yr">2022</span>
+          <strong data-en="Sales forecasting">Peramalan penjualan</strong>
+          <span data-en="Upload sales transactions as CSV and get next month’s forecast per item from a GRU model.">Unggah transaksi penjualan dalam CSV, lalu model GRU meramal penjualan tiap barang untuk bulan berikutnya.</span>
+          <em>Python, Keras, Flask</em></a></li>
+        <li><a href="https://github.com/diegoray/spk-saw">
+          <span class="yr">2022</span>
+          <strong data-en="Decision support">Pendukung keputusan</strong>
+          <span data-en="Ranks alternatives with the Simple Additive Weighting method.">Memeringkat alternatif dengan metode Simple Additive Weighting.</span>
+          <em>PHP, JavaScript</em></a></li>
+        <li><a href="https://github.com/diegoray/presensi-geolokasi">
+          <span class="yr">2021</span>
+          <strong data-en="Geolocation attendance">Presensi geolokasi</strong>
+          <span data-en="Staff attendance tied to points on a map, with leave requests and an admin role.">Presensi pegawai berdasarkan titik di peta, lengkap dengan cuti dan peran admin.</span>
+          <em>Laravel, Livewire</em></a></li>
+      </ul>
+      <p class="all"><a href="https://github.com/diegoray?tab=repositories" data-en="All repositories on GitHub">Semua repositori di GitHub</a></p>
+    </section>
+
+    <!-- Repo kantor bersifat privat: jangan menaruh tautan, screenshot, nama bank, atau detail server di sini. -->
+    <section class="office" id="kantor">
+      <div class="office-head">
+        <h2 data-en="Professional work">Project profesional</h2>
+        <p data-en="Apps I’ve built for company operations. The code is private, so this is only a summary.">Aplikasi yang saya kerjakan untuk operasional perusahaan. Kodenya privat, jadi di sini hanya ringkasannya.</p>
+      </div>
+
+      <article class="mpay">
+        <div>
+          <h3>M Pay</h3>
+          <p class="lede" data-en="Connects the till to the bank’s card terminal.">Menghubungkan kasir dengan mesin EDC bank.</p>
+          <p data-en="The till only sends an amount and a payment method. M Pay picks the terminal, passes the payment to the bank, and returns the result. The first version runs on Laravel, and I’m now rewriting it in Go and Next.js.">Kasir cukup mengirim nominal dan metode bayar. M Pay memilih terminal, meneruskan pembayaran ke bank, lalu mengembalikan hasilnya. Versi pertamanya memakai Laravel, dan sekarang saya tulis ulang dengan Go dan Next.js.</p>
+          <p class="facts"><span data-en="2026, main developer">2026, developer utama</span><span>Laravel, React, Go, Next.js, PostgreSQL, Redis, Docker</span></p>
+        </div>
+        <div class="flow">
+          <ol>
+            <li data-en="Till">Kasir</li>
+            <li class="self">M Pay</li>
+            <li>Bank</li>
+            <li data-en="Card terminal">Mesin EDC</li>
+          </ol>
+          <p data-en="payment result">hasil pembayaran</p>
+        </div>
+      </article>
+
+      <div class="office-more">
+        <article>
+          <h3>Audit System</h3>
+          <p data-en="Runs store and back-office audits, from checklists and verification to official records and reports.">Mengelola audit toko dan back office, dari checklist dan verifikasi sampai berita acara dan laporan.</p>
+          <p class="facts"><span data-en="2024 to now, main developer">2024 sampai sekarang, developer utama</span><span>Laravel, Blade, MySQL, AWS S3</span></p>
+        </article>
+        <article>
+          <h3>Commercial Space</h3>
+          <p data-en="Manages promotional space rented out in stores: contracts, tiered approvals, media placement on the floor plan, and proof of installation.">Mengelola sewa area promosi di toko: kontrak, persetujuan berjenjang, letak media di denah, dan bukti pemasangan.</p>
+          <p class="facts"><span data-en="2025 to now, main developer in a team">2025 sampai sekarang, developer utama dalam tim</span><span>Laravel, Blade, AWS S3</span></p>
+        </article>
+        <article>
+          <h3>Budgeting</h3>
+          <p data-en="Tracks yearly budgets by location and department, from planning and transactions to adjustments.">Mengelola anggaran tahunan per lokasi dan departemen, dari perencanaan dan transaksi sampai penyesuaian.</p>
+          <p class="facts"><span data-en="2025 to 2026, team of three">2025 sampai 2026, tim tiga orang</span><span>Laravel, React, Inertia, PostgreSQL</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills" id="keahlian">
+      <h2 data-en="Skills">Keahlian</h2>
+      <dl>
+        <div>
+          <dt data-en="Every day">Setiap hari</dt>
+          <dd class="big">Laravel, PHP, Golang, Blade, JavaScript, HTML, CSS</dd>
+        </div>
+        <div>
+          <dt data-en="In my own projects">Di project sendiri</dt>
+          <dd class="mid">Next.js, TypeScript, Tailwind, PostgreSQL, Docker, Swift</dd>
+        </div>
+        <div>
+          <dt data-en="Used before">Pernah dipakai</dt>
+          <dd class="small">Python, Flask, Keras, Livewire, Vue, CodeIgniter</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="career" id="pengalaman">
+      <h2 data-en="Experience">Pengalaman</h2>
+      <!-- --m = lama dalam bulan, menentukan panjang garis -->
+      <ol>
+        <li class="now" style="--m: 29">
+          <p class="when" data-en="Aug 2024 to now">Agu 2024 sampai sekarang</p>
+          <h3>Programmer</h3>
+          <p class="where">PT Global Retailindo Pratama (M Mart)</p>
+          <p class="how" data-en="Full-time, Denpasar">Penuh waktu, Denpasar</p>
+          <p><a href="#kantor" data-en="See the work">Lihat project-nya</a></p>
+        </li>
+        <li class="before" style="--m: 22">
+          <p class="when" data-en="Oct 2022 to Aug 2024">Okt 2022 sampai Agu 2024</p>
+          <h3>Web Developer</h3>
+          <p class="where">INSTIKI</p>
+          <p class="how" data-en="Freelance, hybrid, Denpasar">Freelance, hybrid, Denpasar</p>
+        </li>
+        <li class="study" style="--m: 50">
+          <p class="when" data-en="Aug 2018 to Oct 2022">Agu 2018 sampai Okt 2022</p>
+          <h3 data-en="Bachelor of Computer Science">Sarjana Komputer</h3>
+          <p class="where">Institut Bisnis dan Teknologi Indonesia (INSTIKI)</p>
+          <p class="how" data-en="Information Technology">Teknologi Informasi</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div class="contact-copy">
+        <h2 data-en="Copy, then say hello.">Salin, lalu sapa saya.</h2>
+        <p data-en="I’m open to remote work. This panel borrows from ClipHistory: click an item to copy it.">Saya terbuka untuk kerja remote. Panel ini meminjam bentuk ClipHistory: klik satu item untuk menyalinnya.</p>
+      </div>
+
+      <div class="panel">
+        <label class="visually-hidden" for="find" data-en="Search contacts">Cari kontak</label>
+        <input id="find" type="search" autocomplete="off" placeholder="Cari kontak…" data-en-placeholder="Search contacts…">
+        <ul class="items">
+          <li>
+            <button type="button" data-copy="diegoray911@gmail.com"><b>diegoray911@gmail.com</b><small data-en="Email, pinned">Email, disematkan</small></button>
+            <a href="mailto:diegoray911@gmail.com" data-en="Write">Tulis</a>
+          </li>
+          <li>
+            <button type="button" data-copy="https://www.linkedin.com/in/diegoray/"><b>linkedin.com/in/<wbr>diegoray</b><small>LinkedIn</small></button>
+            <a href="https://www.linkedin.com/in/diegoray/" data-en="Open">Buka</a>
+          </li>
+          <li>
+            <button type="button" data-copy="https://github.com/diegoray"><b>github.com/diegoray</b><small>GitHub</small></button>
+            <a href="https://github.com/diegoray" data-en="Open">Buka</a>
+          </li>
+          <li>
+            <button type="button" data-copy-self><b data-en="Hi Diego, I saw your portfolio and would like to talk about a project.">Halo Diego, saya melihat portofolio Anda dan ingin membahas sebuah project.</b><small data-en="An opening line, if you need one">Kalimat pembuka, kalau perlu</small></button>
+          </li>
+          <li>
+            <button type="button" data-copy="Bali, Indonesia (UTC+8)"><b>Bali, Indonesia</b><small><span data-en="Local time">Waktu setempat</span> <time id="bali-time">UTC+8</time></small></button>
+          </li>
+        </ul>
+        <p class="empty" hidden data-en="Nothing matches. Try “email”.">Tidak ada yang cocok. Coba “email”.</p>
+        <p class="status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Diego Ray, 2026</span>
+    <a href="#top" data-en="Back to top">Kembali ke atas</a>
+  </footer>
+
+  <script src="assets/vendor/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
